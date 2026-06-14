@@ -76,7 +76,7 @@
     "lit": "^3.2.1",
     "lodash-es": "^4.17.21",
     "lottie-react": "^2.4.0",
-    "mermaid": "^11.12.2",
+    "mermaid": "^11.15.0",
     "mp4-muxer": "^5.2.2",
     "nanoid": "^5.1.6",
     "next-themes": "^0.4.4",
@@ -111,6 +111,6 @@
     "fake-indexeddb": "^6.0.0",
     "happy-dom": "^20.3.0",
     "lodash-es": "^4.17.21",
-    "vitest": "^3.2.4"
+    "vitest": "^3.2.6"
   }
 }
